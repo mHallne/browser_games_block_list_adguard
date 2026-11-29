@@ -61,3 +61,8 @@
 ||snapgame.app^
 ||arcadezip.com^
 ||gugi.io^
+||venagames.com^
+||playcrazygames.com^
+||webgame.fun^
+||gamequark.io^
+||webgameplus.com^

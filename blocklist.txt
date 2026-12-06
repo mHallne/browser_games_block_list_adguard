@@ -66,3 +66,6 @@
 ||webgame.fun^
 ||gamequark.io^
 ||webgameplus.com^
+||gameziko.com^
+||blitzcade.com^
+||playpixelsprout.com^

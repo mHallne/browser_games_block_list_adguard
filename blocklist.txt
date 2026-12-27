@@ -80,3 +80,9 @@
 ||koiarcade.com^
 ||weeklyarcade.games^
 ||zenfungames.com^
+||playdock.top^
+||mntgames.com^
+||bigqplay.com^
+||tnchub.com^
+||ilovewebgames.com^
+||uploadarcade.com^
